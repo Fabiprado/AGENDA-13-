@@ -1,0 +1,41 @@
+body{
+background-color: #1e1d20;
+}
+.principal {
+width: 100%;
+display: flex; /* ITEM FUNDAMENTAL: Ativa o Flexbox, permitindo que as colunas fiquem lado a lado na mesma linha. */
+display: flex;
+flex-direction: row;
+
+}
+
+.coluna1{
+
+align-items: center;
+margin: 1%;
+}
+
+h2 {
+  color: rgb(6, 209, 192);
+  text-align: center;
+  margin-top: 20px;
+  font-size: 6em;
+}
+
+.coluna1{
+flex-grow: 1; /* FUNÇÃO DESTE ITEM: Faz a coluna crescer automaticamente para dividir o espaço da tela de forma igual com as outras. */  
+flex-grow: 1;
+height: 150px;
+}
+img{
+width: 100%;
+margin: 1.5%;
+}
+h1{
+text-align:center;
+color: rgb(6, 135, 209);
+font-size: 4.5em;
+}
+a:link, a:visited{
+color: #fff;
+}
